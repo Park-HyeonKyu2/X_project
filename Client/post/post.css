@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: #f9f8f3;
+    color: #17202a;
+    font-family: Arial, "Noto Sans KR", sans-serif;
+}
+
+button,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(100% - 32px, 680px);
+    margin: 0 auto;
+    padding: 32px 0 80px;
+}
+
+/* 헤더 */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.header h1 {
+    color: #f38840;
+    font-size: 30px;
+}
+
+.cancel-Btn,
+.edit-text-Btn,
+.logoutBtn {
+    padding: 9px 16px;
+    border: 1px solid #d8e0e7;
+    border-radius: 999px;
+    background: white;
+    color: #716253;
+}
+
+.logoutBtn:hover {
+    background: #eef6fc;
+}
+
+/* 게시글 작성 */
+
+.write-card {
+    padding: 22px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 24px rgba(100, 100, 98, 0.212);
+}
+
+.write-card h2 {
+    margin-bottom: 16px;
+    font-size: 19px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    max-height: 300px;
+    padding: 14px;
+    border: 1px solid #d8e0e7;
+    border-radius: 14px;
+    outline: none;
+    resize: vertical;
+    scrollbar-width: none;
+}
+
+textarea:focus {
+    border-color: #f38840;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 14px;
+}
+
+.form-footer button {
+    padding: 10px 20px;
+    border: 0;
+    border-radius: 999px;
+    background: #f38840;
+    color: white;
+    font-weight: 700;
+}
+
+.form-footer button:hover {
+    background: #df7732;
+}
+
+/* 게시글 목록 */
+
+.feed-title {
+    margin: 30px 0 14px;
+    font-size: 20px;
+}
+
+.post-list {
+    display: grid;
+    gap: 14px;
+}
+
+.post-item {
+    list-style: none;
+}
+
+.post-card {
+    padding: 20px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 24px rgba(100, 100, 98, 0.212);
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.post-author-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-author span,
+.post-card time {
+    color: #3f4b56;
+    font-size: 13px;
+}
+
+.avatar {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1d9bf0, #8b5cf6);
+    color: white;
+    font-weight: 700;
+}
+
+.post-text {
+    margin: 16px 0;
+    line-height: 1.65;
+    white-space: pre-wrap;
+}
+
+.selectBtn {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+.editBtn,
+.deleteBtn {
+    float: right;
+    padding: 0px;
+    border: none;
+    border-radius: 999px;
+    background: none;
+    color: #443a30;
+    margin-right: 8px;
+    right: 0;
+}
+
+.editBtn:hover,
+.deleteBtn:hover {
+    color: #f38840;
+}
+
+.cancel-Btn,
+.edit-text-Btn {
+    font-size: 14px;
+    margin-right: 4px;
+    padding: 3px 5px;
+    background-color: none;
+    border-radius: 999px;
+}
