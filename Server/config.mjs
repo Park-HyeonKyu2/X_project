@@ -23,5 +23,8 @@ export const config = {
     },
     db: {
         host: required("DB_HOST")
+    },
+    FE_URL: {
+        FRONTEND_URL: required("FRONTEND_URL")
     }
 }

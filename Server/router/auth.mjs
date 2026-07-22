@@ -1,23 +1,18 @@
 import express from "express"
 import * as authController from "../controller/auth.mjs"
 import { isAuth } from "../middleware/auth.mjs"
-import path from "path"
-import { fileURLToPath } from "url"
+import { config } from "../config.mjs"
 
 const router = express.Router()
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const FRONTEND_URL = config.FE_URL.FRONTEND_URL || "http://localhost:5173/"
 
 router.get("/login", (req, res) => {
-    res.sendFile(
-        path.join(__dirname, "../../Client/login/index.html")
-    )
+    res.redirect(`${FRONTEND_URL}/login`)
 })
 
 router.get("/signup", (req, res) => {
-    res.sendFile(
-        path.join(__dirname, "../../Client/signup/signup.html")
-    )
+    res.redirect(`${FRONTEND_URL}/signup`)
 })
 
 // 회원가입

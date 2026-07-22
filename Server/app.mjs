@@ -3,18 +3,24 @@ import { config } from "./config.mjs"
 import { connectDB } from "./db/database.mjs"
 import authRouter from "./router/auth.mjs"
 import postsRouter from "./router/posts.mjs"
-import path from "path"
-import { fileURLToPath } from "url"
 import dns from "node:dns"
+import cors from "cors"
 
 dns.setServers(["8.8.8.8", "1.1.1.1"])
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const app = express()
+
+app.use(
+    cors({
+        origin: "http://localhost:5173",
+        methods: ["GET", "POST", "PUT", "DELETE"]
+    })
+)
+
 app.use(express.json())
-app.use(express.static(path.join(__dirname, "../Client")))
 
 app.get("/", (req, res) => {
-    res.redirect("/auth/login")
+    res.send("Node.js X_Project 서버가 정상 실행 중입니다.")
 })
 
 app.use("/auth", authRouter)
